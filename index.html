@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تسجيل بطولة تونتي - Rocket League</title>
+<style>
+:root {
+    --rl-blue: #0078F2;
+    --rl-orange: #FF8D1B;
+    --bg-dark: #0f1216;
+    --bg-panel: #1a1e24;
+    --text-light: #ffffff;
+    --font-main: 'Tahoma', 'Arial', sans-serif;
+    --font-display: 'Impact', sans-serif;
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background-color:var(--bg-dark); color:var(--text-light); font-family:var(--font-main); line-height:1.8; }
+a { text-decoration:none; color:inherit; }
+.container { max-width:1200px; margin:0 auto; padding:0 20px; }
+section { padding:80px 0; }
+header { background:linear-gradient(90deg, rgba(0,120,242,0.1) 0%, rgba(255,141,27,0.1) 100%); border-bottom:2px solid var(--rl-orange); padding:20px 0; position:sticky; top:0; z-index:1000; backdrop-filter:blur(10px); }
+.nav-flex { display:flex; justify-content:space-between; align-items:center; }
+.logo { font-family:var(--font-display); font-size:1.5rem; color:var(--rl-blue); text-transform:uppercase; letter-spacing:2px; border:2px solid var(--rl-blue); padding:5px 15px; border-radius:5px; }
+.hero { background:radial-gradient(circle at center, #2a313c 0%, var(--bg-dark) 70%); text-align:center; padding:150px 0 100px; }
+.hero-content { position:relative; z-index:1; }
+h1 { font-family:var(--font-display); font-size:3rem; margin-top:20px; text-shadow:0 0 20px var(--rl-blue); }
+h1 span { color:var(--rl-orange); text-shadow:0 0 20px var(--rl-orange); }
+.btn { display:inline-block; background:var(--rl-orange); color:white; padding:15px 40px; font-size:1.1rem; font-weight:bold; border:none; border-radius:50px; cursor:pointer; transition:transform 0.2s, box-shadow 0.2s; box-shadow:0 0 15px rgba(255,141,27,0.5); }
+.btn:hover { transform:scale(1.05); box-shadow:0 0 25px rgba(255,141,27,0.8); }
+.rules-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap:30px; margin-top:40px; }
+.rule-card { background:var(--bg-panel); padding:30px; border-right:4px solid var(--rl-blue); border-radius:10px 0 0 10px; }
+.rule-card h3 { color:var(--rl-blue); margin-bottom:15px; }
+#register { background-color:#12151a; }
+.form-container { background:var(--bg-panel); padding:40px; border-radius:15px; max-width:600px; margin:0 auto; border:1px solid #333; box-shadow:0 10px 30px rgba(0,0,0,0.5); }
+.form-group { margin-bottom:20px; }
+label { display:block; margin-bottom:8px; font-weight:bold; color:#ddd; }
+input, select { width:100%; padding:12px; background:var(--bg-dark); border:1px solid #444; color:white; border-radius:5px; font-size:1rem; }
+input:focus, select:focus { outline:none; border-color:var(--rl-blue); box-shadow:0 0 8px rgba(0,120,242,0.4);}
+.form-footer { text-align:center; margin-top:30px; }
+footer { text-align:center; padding:40px 0; background:#000; color:#777; font-size:0.9rem; }
+@media(max-width:768px){ h1{font-size:2rem;} .hero{padding:100px 0 60px;} }
+</style>
+</head>
+<body>
+
+<header>
+<div class="container nav-flex">
+    <div class="logo">بطولة تونتي</div>
+    <a href="#register" class="btn" style="padding:10px 20px; font-size:0.9rem;">سجل الآن</a>
+</div>
+</header>
+
+<section class="hero">
+<div class="container hero-content">
+    <img src="https://cdn.discordapp.com/attachments/1325488202168930406/1463281964109791232/KyqLExB.png" alt="شعار البطولة" style="width:200px; height:auto; margin-bottom:20px; border-radius:50%;">
+    <h1>بطولة <span>روكيت ليق</span></h1>
+    <p style="font-size:1.2rem; margin-bottom:40px; color:#ccc;">نافس الأقوى. أثبت مستواك. وسيطر على الملعب.</p>
+    <a href="#register" class="btn">تسجيل الفريق</a>
+</div>
+</section>
+
+<section id="info">
+<div class="container">
+<h2 style="text-align:center;">تفاصيل البطولة</h2>
+<div class="rules-grid">
+    <div class="rule-card"><h3>نظام اللعب</h3><p>3 ضد 3. خروج مغلوب. الأفضل من 3 مباريات حتى النهائي (الأفضل من 5).</p></div>
+    <div class="rule-card"><h3>المتطلبات</h3><p>جميع اللاعبين يجب أن يكونوا في ديسكورد تونتي. الكابتن مسؤول عن الحضور قبل 30 دقيقة.</p></div>
+    <div class="rule-card"><h3>الجوائز</h3><p>ألقاب خاصة في الديسكورد وشرف الفوز. (تفاصيل الجوائز لاحقًا).</p></div>
+</div>
+</div>
+</section>
+
+<section id="register">
+<div class="container">
+<h2 style="text-align:center;">تسجيل الفريق</h2>
+<p style="text-align:center; margin-bottom:40px; color:#888;">عبّئ البيانات أدناه لتأكيد مشاركتك.</p>
+
+<div class="form-container">
+<form id="main-form" method="POST" action="https://script.google.com/macros/s/AKfycbwFdozI_abdrtI0bC-hOUrB7e4XGdP73-kZikVLm1Pwn5ScuVf0HWCzcHemTfpTebCZug/exec">
+
+<div class="form-group">
+<label>اسم الفريق</label>
+<input type="text" name="teamName" required placeholder="مثال: أساطير الصواريخ">
+</div>
+
+<div class="form-group">
+<label>ديسكورد الكابتن</label>
+<input type="text" name="discordCaptain" required placeholder="Username#1234">
+</div>
+
+<div class="form-group">
+<label>البريد الإلكتروني</label>
+<input type="email" name="emailCaptain" required placeholder="example@email.com">
+</div>
+
+<div class="form-group">
+<label>متوسط رانك الفريق</label>
+<select name="teamRank">
+<option>برونز</option>
+<option>سيلفر</option>
+<option>غولد</option>
+<option>بلاتينيوم</option>
+<option>دايموند</option>
+<option>تشامبيون</option>
+<option>جراند تشامبيون</option>
+<option>سوبر سونيك ليجند</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>قائمة اللاعبين</label>
+<input type="text" name="playerList" placeholder="معرف اللاعب الثاني، الثالث...">
+</div>
+
+<div class="form-footer">
+<button type="submit" class="btn" style="width:100%;">إرسال التسجيل</button>
+</div>
+
+</form>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<p>© 2026 بطولة تونتي. غير تابعة لشركة Psyonix.</p>
+</div>
+</footer>
+
+<script>
+// Scroll smooth
+document.querySelectorAll('a[href^="#"]').forEach(anchor=>{
+    anchor.addEventListener('click',function(e){
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+    });
+});
+</script>
+
+</body>
+</html>
